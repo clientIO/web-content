@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-font-awesome
-generated: 2026-11-30
+generated: 2026-12-01
 format: markdown
 ---
 
