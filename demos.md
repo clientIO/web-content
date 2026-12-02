@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/demos
-generated: 2026-12-01
+generated: 2026-12-02
 format: markdown
 ---
 

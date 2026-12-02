@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/15-community-designed-demo-apps
-generated: 2026-12-01
+generated: 2026-12-02
 format: markdown
 ---
 
