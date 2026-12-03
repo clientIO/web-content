@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/pricing
-generated: 2026-12-02
+generated: 2026-12-03
 format: plaintext
 ---
 
@@ -10,13 +10,9 @@ Our license is sold per developer, making it flexible and easy to scale for proj
 
 JointJS+ comes in two plans. Standard has everything your team needs to build and ship. Enterprise adds control, security and a long term partnership.
 
-‣Cyber Monday75% off this plan
-
 Perpetual standard license for unlimited commercial use with an optional annual update subscription to always work with the latest JointJS+ version.
 
-~~Regular price $3,490~~−75% with code
-
-$872.50
+$3,490
 
 Per developer (pay once, use forever)
 
@@ -26,15 +22,7 @@ Per developer (pay once, use forever)
 
 Per developer (1st year free)
 
-Cyber Monday coupon code
-CYBERMONDAY26
-
-Copy
-
-Enter it at checkout. Watch the 25-second guide (opens in a new tab)
-Offer ends 1 December, 23:59 CET
-
-BUY NOW AT 75% OFF
+BUY NOW
 
 START A 30-DAY TRIAL
 
