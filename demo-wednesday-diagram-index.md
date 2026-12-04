@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-diagram-index
-generated: 2026-12-03
+generated: 2026-12-04
 format: markdown
 ---
 
