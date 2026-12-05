@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog
-generated: 2026-12-04
+generated: 2026-12-05
 format: markdown
 ---
 
@@ -37,6 +37,18 @@ Demo Wednesday
 Thank you! Your submission has been received!
 
 Oops! Something went wrong while submitting the form.
+
+Zoran Jambor
+
+Dec 4, 2026
+
+[### Real-time collaboration diagram editor built with JointJS+ and Liveblocks
+
+A quick overview of the JointJS+ demo that uses Liveblocks integration for real-time collaboration on production-grade diagrams.
+
+Tutorials](/blog/playbook-real-time-collaboration-diagram-editor-built-with-jointjs-and-liveblocks)
+
+[Read article](/blog/playbook-real-time-collaboration-diagram-editor-built-with-jointjs-and-liveblocks)
 
 Zoran Jambor
 
@@ -127,18 +139,6 @@ We're proud to share that JointJS has been recognized in ComponentSource's 2026 
 Company News](/blog/jointjs-wins-two-componentsource-awards-for-2026)
 
 [Read article](/blog/jointjs-wins-two-componentsource-awards-for-2026)
-
-Zoran Jambor
-
-Jul 21, 2026
-
-[### How to get started with JointJS for React
-
-A practical, hands-on guide on getting started with JointJS for React, outlining the best ways you can jump into it without much effort.
-
-JointJS for React](/blog/how-to-get-started-with-jointjs-for-react)
-
-[Read article](/blog/how-to-get-started-with-jointjs-for-react)
 
 [Next](?df86e59f_page=2)
 

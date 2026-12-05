@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/jointjs-vs-gojs
-generated: 2026-12-04
+generated: 2026-12-05
 format: markdown
 ---
 

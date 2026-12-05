@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/all-demos
-generated: 2026-12-04
+generated: 2026-12-05
 format: markdown
 ---
 
@@ -831,6 +831,34 @@ Integration
 Validation
 
 Zoom & Pan
+
+11
+
+Drag & Drop
+
+11
+
+Element palette
+
+11
+
+Integration
+
+JointJS+
+
+This is some text inside of a div block.
+
+#### Real-Time Collaboration
+
+A real-time collaborative process designer built with JointJS+ and Liveblocks.
+
+joinjs
+
+JointJS+
+
+Integration
+
+Drag & Drop
 
 11
 
@@ -4847,42 +4875,6 @@ Integration
 Toolbar
 
 Element palette
-
-11
-
-Element palette
-
-11
-
-Automatic layout
-
-11
-
-Collapse & Expand
-
-11
-
-Custom shapes
-
-JointJS+
-
-This is some text inside of a div block.
-
-#### Tree Stencil
-
-This demo brings the power of the TreeLayout to the Stencil allowing users to create a directory of Stencil elements.
-
-joinjs
-
-JointJS+
-
-Element palette
-
-Automatic layout
-
-Collapse & Expand
-
-Custom shapes
 
 [Next](?8ed441d6_page=2)
 

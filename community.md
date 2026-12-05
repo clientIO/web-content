@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/community
-generated: 2026-12-04
+generated: 2026-12-05
 format: markdown
 ---
 
@@ -44,6 +44,16 @@ Talk diagramming with the developers who build the library.
 
 Zoran Jambor
 
+Dec 4, 2026
+
+[### Real-time collaboration diagram editor built with JointJS+ and Liveblocks
+
+A quick overview of the JointJS+ demo that uses Liveblocks integration for real-time collaboration on production-grade diagrams.](/blog/playbook-real-time-collaboration-diagram-editor-built-with-jointjs-and-liveblocks)
+
+[Read article](/blog/playbook-real-time-collaboration-diagram-editor-built-with-jointjs-and-liveblocks)
+
+Zoran Jambor
+
 Nov 26, 2026
 
 [### How to easily route diagram links around nodes (and stop links from colliding)
@@ -61,16 +71,6 @@ Nov 3, 2026
 A brief overview of the Mermaid Editor built in JointJS+ for React, which lets you embed a proper two-way Mermaid editor in your production-grade applications and tools and gives your users the option to edit either Mermaid text or the diagram visually, updating the Mermaid in your database.](/blog/how-to-embed-a-visual-mermaid-editor-in-your-react-app)
 
 [Read article](/blog/how-to-embed-a-visual-mermaid-editor-in-your-react-app)
-
-Zoran Jambor
-
-Oct 13, 2026
-
-[### New demo: Shikaku, a puzzle game built with JointJS+
-
-An introduction and overview of the new JointJS+ demo, a Shikaku puzzle game.](/blog/shikaku-a-puzzle-game-built-with-jointjs)
-
-[Read article](/blog/shikaku-a-puzzle-game-built-with-jointjs)
 
 ## Speed up your development with a powerful library
 
