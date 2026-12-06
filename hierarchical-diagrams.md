@@ -1,7 +1,7 @@
 ---
 source: https://www.jointjs.com/demos/hierarchical-diagrams
 github: https://raw.githubusercontent.com/clientIO/joint-demos/main/hierarchical-diagrams/README.md
-generated: 2026-12-05
+generated: 2026-12-06
 format: markdown
 ---
 

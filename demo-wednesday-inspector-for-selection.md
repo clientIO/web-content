@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-inspector-for-selection
-generated: 2026-12-05
+generated: 2026-12-06
 format: markdown
 ---
 

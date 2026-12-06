@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-electric-generator
-generated: 2026-12-05
+generated: 2026-12-06
 format: markdown
 ---
 

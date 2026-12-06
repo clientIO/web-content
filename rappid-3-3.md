@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/rappid-3-3
-generated: 2026-12-05
+generated: 2026-12-06
 format: markdown
 ---
 
@@ -50,9 +50,9 @@ Another new demo that shows you how to provide a seamless drag&drop functionalit
 
 The paper object now provides an option to make labels snap on their links, even on curved lines:
 
-##### Complete [JointJS+ 3.3 Changelog with sample code and screenshots is here](/cdn-cgi/l/email-protection#dfb7ababaface5f0f0bcb7beb1b8bab3b0b8f1b5b0b6b1abb5acf1bcb0b2f0adbeafafb6bbf0ecf1ecf1eff0bcb7beb1b8bab3b0b8).
+##### Complete [JointJS+ 3.3 Changelog with sample code and screenshots is here](/cdn-cgi/l/email-protection#a6ced2d2d6d59c8989c5cec7c8c1c3cac9c188ccc9cfc8d2ccd588c5c9cb89d4c7d6d6cfc289958895889689c5cec7c8c1c3cac9c1).
 
-We hope you'll get the most from these new features, fixes and updates. Please don't hesitate to [get in touch](/cdn-cgi/l/email-protection#452a37220526292c202b316b2c2a) with questions or comments.
+We hope you'll get the most from these new features, fixes and updates. Please don't hesitate to [get in touch](/cdn-cgi/l/email-protection#117e637651727d78747f653f787e) with questions or comments.
 
 ‍
 
