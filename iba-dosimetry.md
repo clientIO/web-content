@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/showcase/iba-dosimetry
-generated: 2026-12-06
+generated: 2026-12-07
 format: markdown
 ---
 
