@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/link-teleports
-generated: 2026-12-07
+generated: 2026-12-08
 format: markdown
 ---
 

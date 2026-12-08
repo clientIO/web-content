@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog
-generated: 2026-12-07
+generated: 2026-12-08
 format: markdown
 ---
 
@@ -12,7 +12,9 @@ Zoran Jambor
 
 Nov 3, 2026
 
-A brief overview of the Mermaid Editor built in JointJS+ for React, which lets you embed a proper two-way Mermaid editor in your production-grade applications and tools and gives your users the option to edit either Mermaid text or the diagram visually, updating the Mermaid in your database.](/blog/how-to-embed-a-visual-mermaid-editor-in-your-react-app)
+A brief overview of the Mermaid Editor built in JointJS+ for React, which lets you embed a proper two-way Mermaid editor in your production-grade applications and tools and gives your users the option to edit either Mermaid text or the diagram visually, updating the Mermaid in your database.
+
+Tutorials](/blog/how-to-embed-a-visual-mermaid-editor-in-your-react-app)
 
 [Read article](/blog/how-to-embed-a-visual-mermaid-editor-in-your-react-app)
 
@@ -56,7 +58,9 @@ Nov 26, 2026
 
 [### How to easily route diagram links around nodes (and stop links from colliding)
 
-Find out how to use the @joint/router-avoid package for JointJS for smart, obstacle-aware routing that allows you to create automatic diagram layouts where links avoid nodes and don't overlap.](/blog/how-to-easily-route-diagram-links-around-nodes-and-stop-links-from-colliding)
+Find out how to use the @joint/router-avoid package for JointJS for smart, obstacle-aware routing that allows you to create automatic diagram layouts where links avoid nodes and don't overlap.
+
+Tutorials](/blog/how-to-easily-route-diagram-links-around-nodes-and-stop-links-from-colliding)
 
 [Read article](/blog/how-to-easily-route-diagram-links-around-nodes-and-stop-links-from-colliding)
 
@@ -66,7 +70,9 @@ Nov 3, 2026
 
 [### How to embed a visual Mermaid editor in your React app
 
-A brief overview of the Mermaid Editor built in JointJS+ for React, which lets you embed a proper two-way Mermaid editor in your production-grade applications and tools and gives your users the option to edit either Mermaid text or the diagram visually, updating the Mermaid in your database.](/blog/how-to-embed-a-visual-mermaid-editor-in-your-react-app)
+A brief overview of the Mermaid Editor built in JointJS+ for React, which lets you embed a proper two-way Mermaid editor in your production-grade applications and tools and gives your users the option to edit either Mermaid text or the diagram visually, updating the Mermaid in your database.
+
+Tutorials](/blog/how-to-embed-a-visual-mermaid-editor-in-your-react-app)
 
 [Read article](/blog/how-to-embed-a-visual-mermaid-editor-in-your-react-app)
 
@@ -112,7 +118,9 @@ Sep 21, 2026
 
 [### 10 practical JointJS performance tips for fast, efficient production-grade diagrams
 
-A hands-on guide to optimizing JontJS performance with practical tips to help you develop fluid, fast, production-grade diagrams.](/blog/10-practical-jointjs-performance-tips-for-fast-efficient-production-grade-diagrams)
+A hands-on guide to optimizing JontJS performance with practical tips to help you develop fluid, fast, production-grade diagrams.
+
+Guides](/blog/10-practical-jointjs-performance-tips-for-fast-efficient-production-grade-diagrams)
 
 [Read article](/blog/10-practical-jointjs-performance-tips-for-fast-efficient-production-grade-diagrams)
 
