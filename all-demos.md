@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/all-demos
-generated: 2026-12-08
+generated: 2026-12-09
 format: markdown
 ---
 
@@ -2616,6 +2616,42 @@ Built-in shapes
 
 11
 
+Highlighters
+
+11
+
+Connection points
+
+11
+
+Link labels
+
+Open source
+
+This is some text inside of a div block.
+
+#### ER Diagrams
+
+This demo application shows the entity-relationship model.
+
+joinjs
+
+JointJS+
+
+Built-in shapes
+
+Highlighters
+
+Connection points
+
+Link labels
+
+11
+
+Built-in shapes
+
+11
+
 Embedding
 
 11
@@ -4827,52 +4863,6 @@ Selection
 Undo/Redo
 
 CSS styling
-
-Element palette
-
-11
-
-Export to JSON
-
-11
-
-Integration
-
-11
-
-Toolbar
-
-11
-
-Save/Load
-
-11
-
-Element palette
-
-11
-
-Undo/Redo
-
-JointJS+
-
-This is some text inside of a div block.
-
-#### Saving and Loading Using File System Access API
-
-This demo shows a plugin that helps implement reading and writing files from the local file system.
-
-joinjs
-
-JointJS+
-
-Save/Load
-
-Export to JSON
-
-Integration
-
-Toolbar
 
 Element palette
 
