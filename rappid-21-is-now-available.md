@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/rappid-21-is-now-available
-generated: 2026-12-09
+generated: 2026-12-10
 format: markdown
 ---
 
@@ -95,7 +95,7 @@ Users with an active JointJS+ Update Subscription can download the 2.1 update fr
 - storage.Local - fix duplicate keys in index
 - add Constellation demo
 
-We hope you enjoy these changes and updates. Please don't hesitate to [get in touch](/cdn-cgi/l/email-protection#d4bba6b394b7b8bdb1baa0fabdbbeba7a1b6beb1b7a0e986b5a4a4bdb0f1e6e4e6fae5fae4f1e6e4a5a1b1a7a0bdbbba) with questions or comments.
+We hope you enjoy these changes and updates. Please don't hesitate to [get in touch](/cdn-cgi/l/email-protection#79160b1e391a15101c170d571016460a0c1b131c1a0d442b180909101d5c4b494b574857495c4b49080c1c0a0d101617) with questions or comments.
 
 ‍
 

@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-move-elements-with-keyboard
-generated: 2026-12-09
+generated: 2026-12-10
 format: markdown
 ---
 

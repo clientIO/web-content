@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/how-to-easily-route-diagram-links-around-nodes-and-stop-links-from-colliding
-generated: 2026-12-09
+generated: 2026-12-10
 format: markdown
 ---
 

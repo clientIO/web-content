@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/contact-us
-generated: 2026-12-09
+generated: 2026-12-10
 format: markdown
 ---
 
@@ -16,7 +16,7 @@ Enterprise and startup offers
 
 Contact e-mail
 
-[[email protected]](/cdn-cgi/l/email-protection#cca5a2aaa38ca6a3a5a2b8a6bfe2afa3a1)
+[[email protected]](/cdn-cgi/l/email-protection#93fafdf5fcd3f9fcfafde7f9e0bdf0fcfe)
 
 You may also check the [FAQ](/faq) for more answers
 
