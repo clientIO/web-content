@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-port-inspector
-generated: 2026-12-10
+generated: 2026-12-11
 format: markdown
 ---
 

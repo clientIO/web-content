@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-presentation-mode
-generated: 2026-12-10
+generated: 2026-12-11
 format: markdown
 ---
 
