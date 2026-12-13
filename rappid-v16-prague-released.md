@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/rappid-v16-prague-released
-generated: 2026-12-12
+generated: 2026-12-13
 format: markdown
 ---
 
