@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/affiliate
-generated: 2026-12-13
+generated: 2026-12-14
 format: markdown
 ---
 

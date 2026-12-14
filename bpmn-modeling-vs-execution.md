@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/bpmn-modeling-vs-execution
-generated: 2026-12-13
+generated: 2026-12-14
 format: markdown
 ---
 
