@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/new-release-jointjs-v3-7
-generated: 2026-12-14
+generated: 2026-12-15
 format: markdown
 ---
 

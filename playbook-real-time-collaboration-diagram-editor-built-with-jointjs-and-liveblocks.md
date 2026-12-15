@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/playbook-real-time-collaboration-diagram-editor-built-with-jointjs-and-liveblocks
-generated: 2026-12-14
+generated: 2026-12-15
 format: markdown
 ---
 

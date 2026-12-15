@@ -1,7 +1,7 @@
 ---
 source: https://www.jointjs.com/demos/data-modeling
 github: https://raw.githubusercontent.com/clientIO/joint-demos/main/data-modeling/README.md
-generated: 2026-12-14
+generated: 2026-12-15
 format: markdown
 ---
 
