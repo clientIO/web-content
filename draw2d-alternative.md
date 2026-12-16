@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/draw2d-alternative
-generated: 2026-12-15
+generated: 2026-12-16
 format: markdown
 ---
 

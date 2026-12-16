@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/success-stories/innovative-workflow-automation-system-launched-in-three-months
-generated: 2026-12-15
+generated: 2026-12-16
 format: markdown
 ---
 

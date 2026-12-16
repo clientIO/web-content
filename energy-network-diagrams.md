@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/energy-network-diagrams
-generated: 2026-12-15
+generated: 2026-12-16
 format: markdown
 ---
 

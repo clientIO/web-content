@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/bpmn-modeling-tools
-generated: 2026-12-15
+generated: 2026-12-16
 format: markdown
 ---
 
