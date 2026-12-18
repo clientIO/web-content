@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/rappid-v14-lisbon-released
-generated: 2026-12-17
+generated: 2026-12-18
 format: markdown
 ---
 
