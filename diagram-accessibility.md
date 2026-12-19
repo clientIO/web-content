@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/diagram-accessibility
-generated: 2026-12-18
+generated: 2026-12-19
 format: markdown
 ---
 
