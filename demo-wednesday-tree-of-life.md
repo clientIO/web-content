@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-tree-of-life
-generated: 2026-12-19
+generated: 2026-12-20
 format: markdown
 ---
 

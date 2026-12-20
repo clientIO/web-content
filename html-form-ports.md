@@ -1,7 +1,7 @@
 ---
 source: https://www.jointjs.com/demos/html-form-ports
 github: https://raw.githubusercontent.com/clientIO/joint-demos/main/html-form-ports/README.md
-generated: 2026-12-19
+generated: 2026-12-20
 format: markdown
 ---
 

@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/showcase/lewi-software
-generated: 2026-12-19
+generated: 2026-12-20
 format: markdown
 ---
 
