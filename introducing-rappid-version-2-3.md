@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/introducing-rappid-version-2-3
-generated: 2026-12-20
+generated: 2026-12-21
 format: markdown
 ---
 
@@ -100,7 +100,7 @@ The Tutorials section has been completely updated including new tutorials for st
 - util - add parseDOMJSON(), dataUriToBlob(), downloadBlob(), downloadDataUri() and isPercentage()
 - util - toggleFullscreen() - fix canceling fullscreen in an iframe
 
-We hope you you'll get the most from these new features, fixes and updates. Please don't hesitate to [get in touch](/cdn-cgi/l/email-protection#c2adb0a582a1aeaba7acb6ecabadfdb1b7a0a8a7a1b6ff90a3b2b2aba6e7f0f293b7a7b1b6abadac) with questions or comments.
+We hope you you'll get the most from these new features, fixes and updates. Please don't hesitate to [get in touch](/cdn-cgi/l/email-protection#89e6fbeec9eae5e0ece7fda7e0e6b6fafcebe3eceafdb4dbe8f9f9e0edacbbb9d8fcecfafde0e6e7) with questions or comments.
 
 ‍
 

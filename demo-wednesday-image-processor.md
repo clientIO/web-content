@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-image-processor
-generated: 2026-12-20
+generated: 2026-12-21
 format: markdown
 ---
 
