@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/looking-back-on-2016-and-forward-to-2017
-generated: 2026-12-21
+generated: 2026-12-22
 format: markdown
 ---
 
@@ -54,7 +54,7 @@ In December we released [another JointJS+ update](https://www.jointjs.com/blog/r
 
 ## Expansion Of Our Custom Coding Service
 
-Did you know that we offer custom coding and applications?  Well now you do!  We work with organizations big and small to help them realize their needs in the most efficient way possible. If you need a solution fast, or want a specific feature or plugin implemented, [get in touch](/cdn-cgi/l/email-protection#3659445176555a5f535842185f59094543545c5355420b75434542595b1304067559525f58511304067f5847435f444f) and let our experienced developers do the work for you.
+Did you know that we offer custom coding and applications?  Well now you do!  We work with organizations big and small to help them realize their needs in the most efficient way possible. If you need a solution fast, or want a specific feature or plugin implemented, [get in touch](/cdn-cgi/l/email-protection#e9869b8ea98a85808c879dc78086d69a9c8b838c8a9dd4aa9c9a9d8684ccdbd9aa868d80878eccdbd9a087989c809b90) and let our experienced developers do the work for you.
 
 ## New Product Released: AppMixer
 

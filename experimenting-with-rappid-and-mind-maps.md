@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/experimenting-with-rappid-and-mind-maps
-generated: 2026-12-21
+generated: 2026-12-22
 format: markdown
 ---
 
@@ -16,7 +16,7 @@ We've already migrated a small section of our documentation over to this new min
 
 #### Check it out here: <https://resources.jointjs.com/mmap/joint.html>
 
-What do you think? We'd [love to hear from you](/cdn-cgi/l/email-protection#127d607552717e7b777c663c7b7d2d616770787771662f567d71677f777c6673667b7d7c3720227f7b7c763720227f7362)!
+What do you think? We'd [love to hear from you](/cdn-cgi/l/email-protection#721d001532111e1b171c065c1b1d4d010710181711064f361d11071f171c0613061b1d1c5740421f1b1c165740421f1302)!
 
 ‍
 
