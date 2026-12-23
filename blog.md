@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog
-generated: 2026-12-22
+generated: 2026-12-23
 format: markdown
 ---
 
@@ -39,6 +39,16 @@ Demo Wednesday
 Thank you! Your submission has been received!
 
 Oops! Something went wrong while submitting the form.
+
+Zoran Jambor
+
+Dec 22, 2026
+
+[### Happy Holidays from the JointJS team
+
+Merry Christmas and a happy New Year from the whole JointJS team with an interactive diagram Christmas card built in JointJS!](/blog/happy-holidays-from-jointjs)
+
+[Read article](/blog/happy-holidays-from-jointjs)
 
 Zoran Jambor
 
@@ -135,18 +145,6 @@ A step-by-step guide to using JointJS for React with the Next.js framework, alon
 JointJS for React](/blog/how-to-use-jointjs-for-react-with-next-js)
 
 [Read article](/blog/how-to-use-jointjs-for-react-with-next-js)
-
-Marek Hozak
-
-Aug 20, 2026
-
-[### JointJS Wins Two ComponentSource Awards for 2026
-
-We're proud to share that JointJS has been recognized in ComponentSource's 2026 annual awards, earning two distinctions based on real global sales.
-
-Company News](/blog/jointjs-wins-two-componentsource-awards-for-2026)
-
-[Read article](/blog/jointjs-wins-two-componentsource-awards-for-2026)
 
 [Next](?df86e59f_page=2)
 

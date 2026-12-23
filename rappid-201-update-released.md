@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/rappid-201-update-released
-generated: 2026-12-22
+generated: 2026-12-23
 format: markdown
 ---
 

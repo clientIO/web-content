@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/community
-generated: 2026-12-22
+generated: 2026-12-23
 format: markdown
 ---
 
@@ -44,6 +44,16 @@ Talk diagramming with the developers who build the library.
 
 Zoran Jambor
 
+Dec 22, 2026
+
+[### Happy Holidays from the JointJS team
+
+Merry Christmas and a happy New Year from the whole JointJS team with an interactive diagram Christmas card built in JointJS!](/blog/happy-holidays-from-jointjs)
+
+[Read article](/blog/happy-holidays-from-jointjs)
+
+Zoran Jambor
+
 Dec 4, 2026
 
 [### Real-time collaboration diagram editor built with JointJS+ and Liveblocks
@@ -61,16 +71,6 @@ Nov 26, 2026
 Find out how to use the @joint/router-avoid package for JointJS for smart, obstacle-aware routing that allows you to create automatic diagram layouts where links avoid nodes and don't overlap.](/blog/how-to-easily-route-diagram-links-around-nodes-and-stop-links-from-colliding)
 
 [Read article](/blog/how-to-easily-route-diagram-links-around-nodes-and-stop-links-from-colliding)
-
-Zoran Jambor
-
-Nov 3, 2026
-
-[### How to embed a visual Mermaid editor in your React app
-
-A brief overview of the Mermaid Editor built in JointJS+ for React, which lets you embed a proper two-way Mermaid editor in your production-grade applications and tools and gives your users the option to edit either Mermaid text or the diagram visually, updating the Mermaid in your database.](/blog/how-to-embed-a-visual-mermaid-editor-in-your-react-app)
-
-[Read article](/blog/how-to-embed-a-visual-mermaid-editor-in-your-react-app)
 
 ## Speed up your development with a powerful library
 
