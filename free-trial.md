@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/free-trial
-generated: 2026-12-23
+generated: 2026-12-24
 format: markdown
 ---
 
