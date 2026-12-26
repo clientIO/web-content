@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-working-with-ports
-generated: 2026-12-25
+generated: 2026-12-26
 format: markdown
 ---
 

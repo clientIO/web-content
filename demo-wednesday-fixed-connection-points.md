@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-fixed-connection-points
-generated: 2026-12-25
+generated: 2026-12-26
 format: markdown
 ---
 

@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/resellers
-generated: 2026-12-25
+generated: 2026-12-26
 format: markdown
 ---
 
