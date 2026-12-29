@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-list-of-links-in-inspector
-generated: 2026-12-28
+generated: 2026-12-29
 format: markdown
 ---
 

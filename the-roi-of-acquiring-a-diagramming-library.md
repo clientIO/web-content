@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/the-roi-of-acquiring-a-diagramming-library
-generated: 2026-12-28
+generated: 2026-12-29
 format: markdown
 ---
 

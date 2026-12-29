@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/success-stories/fast-way-to-compose-ai-models-in-no-code-way
-generated: 2026-12-28
+generated: 2026-12-29
 format: markdown
 ---
 
