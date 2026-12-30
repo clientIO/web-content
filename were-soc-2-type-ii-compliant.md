@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/were-soc-2-type-ii-compliant
-generated: 2026-12-29
+generated: 2026-12-30
 format: markdown
 ---
 

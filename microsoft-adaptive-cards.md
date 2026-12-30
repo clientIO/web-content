@@ -1,7 +1,7 @@
 ---
 source: https://www.jointjs.com/demos/microsoft-adaptive-cards
 github: https://raw.githubusercontent.com/clientIO/joint-demos/main/microsoft-adaptive-cards/README.md
-generated: 2026-12-29
+generated: 2026-12-30
 format: markdown
 ---
 

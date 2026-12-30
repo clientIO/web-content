@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/jointjs-for-react-key-differences-that-change-how-you-build-production-grade-diagrams
-generated: 2026-12-29
+generated: 2026-12-30
 format: markdown
 ---
 
