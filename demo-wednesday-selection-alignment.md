@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-selection-alignment
-generated: 2026-12-30
+generated: 2026-12-31
 format: markdown
 ---
 

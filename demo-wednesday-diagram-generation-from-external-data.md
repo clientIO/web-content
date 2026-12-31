@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-diagram-generation-from-external-data
-generated: 2026-12-30
+generated: 2026-12-31
 format: markdown
 ---
 

@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/rappid-v15-amsterdam-released
-generated: 2026-12-30
+generated: 2026-12-31
 format: markdown
 ---
 
