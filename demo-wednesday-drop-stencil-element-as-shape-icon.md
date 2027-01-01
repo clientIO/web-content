@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-drop-stencil-element-as-shape-icon
-generated: 2026-12-31
+generated: 2027-01-01
 format: markdown
 ---
 

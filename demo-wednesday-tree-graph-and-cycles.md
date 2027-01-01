@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/demo-wednesday-tree-graph-and-cycles
-generated: 2026-12-31
+generated: 2027-01-01
 format: markdown
 ---
 

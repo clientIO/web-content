@@ -1,7 +1,7 @@
 ---
 source: https://www.jointjs.com/demos/confirmation-dialogs
 github: https://raw.githubusercontent.com/clientIO/joint-demos/main/confirmation-dialogs/README.md
-generated: 2026-12-31
+generated: 2027-01-01
 format: markdown
 ---
 

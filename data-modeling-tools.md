@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/data-modeling-tools
-generated: 2026-12-31
+generated: 2027-01-01
 format: markdown
 ---
 
