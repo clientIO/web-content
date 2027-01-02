@@ -1,12 +1,12 @@
 ---
 source: https://www.jointjs.com/cookie-policy
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 
 # Cookies Policy
 
-Copyright © 2009 - 2026 client IO s.r.o.
+Copyright © 2009 - 2027 client IO s.r.o.
 
 ##### **Cookie Policy**
 

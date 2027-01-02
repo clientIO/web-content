@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/success-stories/developing-emergency-services-platform-and-contributing-to-16m-funding-round
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 

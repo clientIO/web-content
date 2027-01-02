@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/rappid-v2-2-released
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 
@@ -96,7 +96,7 @@ Combining these new capabilities with the additional features of JointJS+, one c
 - shapes.BPMN - add `ratio` option for Pool lanes
 - shapes.BPMN - fix Choreography rendering issues and links in Firefox
 
-We hope you you'll get the most from these new features, fixes and updates. Please don't hesitate to [get in touch](/cdn-cgi/l/email-protection#127d607552717e7b777c663c7b7d2d616770787771662f407362627b76372022203c233c2237202263677761667b7d7c) with questions or comments.
+We hope you you'll get the most from these new features, fixes and updates. Please don't hesitate to [get in touch](/cdn-cgi/l/email-protection#8de2ffeacdeee1e4e8e3f9a3e4e2b2fef8efe7e8eef9b0dfecfdfde4e9a8bfbdbfa3bca3bda8bfbdfcf8e8fef9e4e2e3) with questions or comments.
 
 ‍
 

@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/how-to-use-jointjs-for-react-with-next-js
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 

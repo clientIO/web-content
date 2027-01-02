@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/how-to-embed-a-visual-mermaid-editor-in-your-react-app
-generated: 2027-01-01
+generated: 2027-01-02
 format: plaintext
 ---
 

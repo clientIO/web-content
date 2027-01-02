@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/jointjs-rappid-with-chrome-v57-bug-alert
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 

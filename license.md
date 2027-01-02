@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/license
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 
@@ -38,7 +38,7 @@ Advanced features
 
 ## JointJS+ GENERAL LICENSE STATEMENT AND LIMITED WARRANTY
 
-Copyright © 2009 - 2026 client IO s.r.o.
+Copyright © 2009 - 2027 client IO s.r.o.
 
 ##### Business summary
 

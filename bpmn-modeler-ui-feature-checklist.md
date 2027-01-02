@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/bpmn-modeler-ui-feature-checklist
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 

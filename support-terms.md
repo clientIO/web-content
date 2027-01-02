@@ -1,12 +1,12 @@
 ---
 source: https://www.jointjs.com/support-terms
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 
 # JointJS+ support terms and conditions
 
-Copyright © 2003 - 2026 [client IO s.r.o.](https://www.client.io/)
+Copyright © 2003 - 2027 [client IO s.r.o.](https://www.client.io/)
 
 ##### Support and maintanance agreement
 

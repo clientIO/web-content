@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/success-stories/floor-planning-solution-for-better-workspace-management-and-safety
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 

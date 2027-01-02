@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/jointjs-vs-bpmn-js-technical-comparison-for-production-bpmn-editors
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 

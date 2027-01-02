@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/tutorial-customize-jointjs-demo-app-with-claude-code
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 

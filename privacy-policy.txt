@@ -1,12 +1,12 @@
 ---
 source: https://www.jointjs.com/privacy-policy
-generated: 2027-01-01
+generated: 2027-01-02
 format: plaintext
 ---
 
 Privacy Policy
 
-Copyright © 2009 - 2026 client IO s.r.o.
+Copyright © 2009 - 2027 client IO s.r.o.
 
 Privacy Policy
 

@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/mxgraph-to-jointjs-conversion
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 

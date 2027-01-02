@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/javascript-diagramming-libraries
-generated: 2027-01-01
+generated: 2027-01-02
 format: plaintext
 ---
 
@@ -8,7 +8,7 @@ A lot of applications on the Web need some sort of interactive diagramming funct
 
 Do you need to create an orgchart visualization, a flowchart, a workflow procedure, a map overlay, a floor plan, or anything in between? Using a diagramming library may free your hands to allow you to concentrate your efforts where they matter the most – delighting your users with a sleek user interface and quick iteration – while saving money, time, and development effort.
 
-However, the landscape of JavaScript libraries for interactive diagramming is changing every year, and it is a challenge to keep track. Some libraries have recently risen to the spotlight, some have faded away, and some have continued to appeal to customers over time. That is why we have compiled a list of eight libraries which could prove to be the best fit for your project in 2026.
+However, the landscape of JavaScript libraries for interactive diagramming is changing every year, and it is a challenge to keep track. Some libraries have recently risen to the spotlight, some have faded away, and some have continued to appeal to customers over time. That is why we have compiled a list of eight libraries which could prove to be the best fit for your project in 2027.
 
 This article was last updated on December 15, 2025.
 Originally published on July 3, 2023.
@@ -137,13 +137,13 @@ Note: mxGraph
 
 You might have expected to find mxGraph on this list because it is the technology behind the web tool draw.io / diagrams.net – and because the library tends to be mentioned in articles similar to this one (such as here and here). We chose not to include it in our list because mxGraph has undergone a turbulent history in recent years – the library was officially declared end-of-life in 2020 by its original developer.
 
-A fork called maxGraph has sprung up in its absence, developed by a different team. Even though the new library is actively maintained, it has been kept at pre-release versions (0.x.x) ever since the fork, so its API may prove less stable than the original library. As such, we cannot recommend using it in your project in 2026.
+A fork called maxGraph has sprung up in its absence, developed by a different team. Even though the new library is actively maintained, it has been kept at pre-release versions (0.x.x) ever since the fork, so its API may prove less stable than the original library. As such, we cannot recommend using it in your project in 2027.
 
 ℹ️ Explore a direct comparison of mxGraph and JointJS, a mature and ever-evolving alternative: www.jointjs.com/mxgraph-alternative
 
 Summary
 
-We have discussed the top 8 JavaScript libraries for interactive diagramming in 2026. Thank you for investing your time to make it through the whole list – we covered a lot of ground!
+We have discussed the top 8 JavaScript libraries for interactive diagramming in 2027. Thank you for investing your time to make it through the whole list – we covered a lot of ground!
 
 As you could see, each library provides developers with a different set of features. To make it easier to compare them all, here is a table highlighting their similarities and differences:
 

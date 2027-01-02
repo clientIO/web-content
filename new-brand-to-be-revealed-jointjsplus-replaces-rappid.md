@@ -1,6 +1,6 @@
 ---
 source: https://www.jointjs.com/blog/new-brand-to-be-revealed-jointjsplus-replaces-rappid
-generated: 2027-01-01
+generated: 2027-01-02
 format: markdown
 ---
 
